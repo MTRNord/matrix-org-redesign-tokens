@@ -1,0 +1,74 @@
+{
+  "page-header": {
+    "background": {
+      "$value": "{surface.dark}",
+      "$type": "color",
+      "$description": ""
+    },
+    "text": {
+      "$value": "{text.on-dark}",
+      "$type": "color",
+      "$description": ""
+    },
+    "title-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "40",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.2",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "lead-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "22",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1.35",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "breadcrumb-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "13.6",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "breadcrumb-link-text": {
+      "$value": "{text.on-dark-muted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "breadcrumb-current-text": {
+      "$value": "{text.on-dark-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "breadcrumb-separator-text": {
+      "$value": "{text.on-dark-separator}",
+      "$type": "color",
+      "$description": ""
+    }
+  }
+}

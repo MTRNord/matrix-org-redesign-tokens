@@ -22,15 +22,15 @@
     },
     "body-font": {
       "$value": {
-        "fontFamilies": [
-          "{inter}"
-        ],
+        "lineHeights": "1.68",
         "fontSizes": "19",
         "fontWeights": "300",
-        "lineHeights": "1.68",
-        "letterSpacing": "0",
         "textCase": "none",
-        "textDecoration": "none"
+        "textDecoration": "none",
+        "letterSpacing": "0",
+        "fontFamilies": [
+          "{inter}"
+        ]
       },
       "$type": "typography",
       "$description": ""

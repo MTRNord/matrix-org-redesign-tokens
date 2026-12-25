@@ -1,0 +1,64 @@
+{
+  "bridge-tile": {
+    "background": {
+      "$value": "{background-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "border": {
+      "$value": "{border-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "corner-radius": {
+      "$value": "{large-radius}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "text": {
+      "$value": "{heading-text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "count-text": {
+      "$value": "{text-muted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "disabled-text": {
+      "$value": "{text-muted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "title-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "19",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.25",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "count-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "14.4",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1.4",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    }
+  }
+}

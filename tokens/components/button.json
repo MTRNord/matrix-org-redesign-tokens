@@ -1,8 +1,8 @@
 {
   "button": {
     "primary": {
-      "background": {
-        "$value": "{surface.light}",
+      "foreground-hover": {
+        "$value": "{text.on-dark}",
         "$type": "color",
         "$description": ""
       },
@@ -11,55 +11,23 @@
         "$type": "color",
         "$description": ""
       },
-      "border": {
-        "$value": "{text.on-light}",
-        "$type": "color",
-        "$description": ""
-      },
-      "background-hover": {
-        "$value": "{surface.dark}",
-        "$type": "color",
-        "$description": ""
-      },
-      "foreground-hover": {
-        "$value": "{text.on-dark}",
-        "$type": "color",
-        "$description": ""
-      },
-      "border-hover": {
-        "$value": "{text.on-dark}",
-        "$type": "color",
-        "$description": ""
-      }
-    },
-    "secondary": {
       "background": {
-        "$value": "{surface.dark}",
-        "$type": "color",
-        "$description": ""
-      },
-      "foreground": {
-        "$value": "{text.on-dark}",
-        "$type": "color",
-        "$description": ""
-      },
-      "border": {
-        "$value": "{text.on-dark}",
-        "$type": "color",
-        "$description": ""
-      },
-      "background-hover": {
         "$value": "{surface.light}",
         "$type": "color",
         "$description": ""
       },
-      "foreground-hover": {
+      "border": {
         "$value": "{text.on-light}",
         "$type": "color",
         "$description": ""
       },
       "border-hover": {
-        "$value": "{text.on-light}",
+        "$value": "{text.on-dark}",
+        "$type": "color",
+        "$description": ""
+      },
+      "background-hover": {
+        "$value": "{surface.dark}",
         "$type": "color",
         "$description": ""
       }
@@ -71,18 +39,50 @@
     },
     "text": {
       "$value": {
-        "fontFamilies": [
-          "{inter}"
-        ],
+        "lineHeights": "1.2",
         "fontSizes": "18",
         "fontWeights": "700",
-        "lineHeights": "1.2",
-        "letterSpacing": "0",
         "textCase": "none",
-        "textDecoration": "none"
+        "textDecoration": "none",
+        "letterSpacing": "0",
+        "fontFamilies": [
+          "{inter}"
+        ]
       },
       "$type": "typography",
       "$description": ""
+    },
+    "secondary": {
+      "background": {
+        "$value": "{surface.dark}",
+        "$type": "color",
+        "$description": ""
+      },
+      "background-hover": {
+        "$value": "{surface.light}",
+        "$type": "color",
+        "$description": ""
+      },
+      "foreground-hover": {
+        "$value": "{text.on-light}",
+        "$type": "color",
+        "$description": ""
+      },
+      "border-hover": {
+        "$value": "{text.on-light}",
+        "$type": "color",
+        "$description": ""
+      },
+      "foreground": {
+        "$value": "{text.on-dark}",
+        "$type": "color",
+        "$description": ""
+      },
+      "border": {
+        "$value": "{text.on-dark}",
+        "$type": "color",
+        "$description": ""
+      }
     }
   }
 }

@@ -1,0 +1,29 @@
+{
+  "ecosystem-page": {
+    "text": {
+      "$value": "{heading-text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "intro-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "16",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1.75",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "link-text": {
+      "$value": "{ecosystem-link}",
+      "$type": "color",
+      "$description": ""
+    }
+  }
+}

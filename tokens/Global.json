@@ -13,45 +13,45 @@
   },
   "H3": {
     "$value": {
-      "fontFamilies": [
-        "{serif}"
-      ],
+      "lineHeights": "1.2",
       "fontSizes": "19",
       "fontWeights": "700",
-      "lineHeights": "1.2",
-      "letterSpacing": "0",
       "textCase": "none",
-      "textDecoration": "none"
+      "textDecoration": "none",
+      "letterSpacing": "0",
+      "fontFamilies": [
+        "{serif}"
+      ]
     },
     "$type": "typography",
     "$description": ""
   },
   "ImageCaption": {
     "$value": {
-      "fontFamilies": [
-        "{sans}"
-      ],
+      "lineHeights": "1.2",
       "fontSizes": "13",
       "fontWeights": "400",
-      "lineHeights": "1.2",
-      "letterSpacing": "0",
       "textCase": "none",
-      "textDecoration": "none"
+      "textDecoration": "none",
+      "letterSpacing": "0",
+      "fontFamilies": [
+        "{sans}"
+      ]
     },
     "$type": "typography",
     "$description": ""
   },
   "Byline": {
     "$value": {
-      "fontFamilies": [
-        "{sans}"
-      ],
+      "lineHeights": "1.2",
       "fontSizes": "13",
       "fontWeights": "700",
-      "lineHeights": "1.2",
-      "letterSpacing": "0",
       "textCase": "uppercase",
-      "textDecoration": "none"
+      "textDecoration": "none",
+      "letterSpacing": "0",
+      "fontFamilies": [
+        "{sans}"
+      ]
     },
     "$type": "typography",
     "$description": ""
@@ -77,15 +77,15 @@
   },
   "H6": {
     "$value": {
-      "fontFamilies": [
-        "{serif}"
-      ],
+      "lineHeights": "1.2",
       "fontSizes": "12.8",
       "fontWeights": "700",
-      "lineHeights": "1.2",
-      "letterSpacing": "0",
       "textCase": "none",
-      "textDecoration": "none"
+      "textDecoration": "none",
+      "letterSpacing": "0",
+      "fontFamilies": [
+        "{serif}"
+      ]
     },
     "$type": "typography",
     "$description": ""
@@ -98,7 +98,8 @@
           "offsetY": "4",
           "blur": "0",
           "spread": "0",
-          "color": "{offset-shadow}"
+          "color": "{offset-shadow}",
+          "inset": false
         }
       ],
       "$type": "shadow",
@@ -112,11 +113,11 @@
   },
   "footer-item": {
     "$value": {
+      "fontSizes": "16",
+      "fontWeights": "400",
       "fontFamilies": [
         "{inter}"
-      ],
-      "fontSizes": "16",
-      "fontWeights": "400"
+      ]
     },
     "$type": "typography",
     "$description": ""
@@ -143,49 +144,64 @@
       "$value": "{palette.brand.black}",
       "$type": "color",
       "$description": ""
+    },
+    "on-dark-muted": {
+      "$value": "{palette.alpha.white-70}",
+      "$type": "color",
+      "$description": ""
+    },
+    "on-dark-subtle": {
+      "$value": "{palette.alpha.white-60}",
+      "$type": "color",
+      "$description": ""
+    },
+    "on-dark-separator": {
+      "$value": "{palette.alpha.white-45}",
+      "$type": "color",
+      "$description": ""
     }
   },
   "H1": {
     "$value": {
-      "fontFamilies": [
-        "{sans}"
-      ],
+      "lineHeights": "1.2",
       "fontSizes": "36",
       "fontWeights": "700",
-      "lineHeights": "1.2",
-      "letterSpacing": "0",
       "textCase": "none",
-      "textDecoration": "none"
+      "textDecoration": "none",
+      "letterSpacing": "0",
+      "fontFamilies": [
+        "{sans}"
+      ]
     },
     "$type": "typography",
     "$description": ""
   },
   "H4": {
     "$value": {
-      "fontFamilies": [
-        "{serif}"
-      ],
+      "lineHeights": "1.2",
       "fontSizes": "18",
       "fontWeights": "700",
-      "lineHeights": "1.2",
-      "letterSpacing": "0.5",
       "textCase": "none",
-      "textDecoration": "none"
+      "textDecoration": "none",
+      "letterSpacing": "0.5",
+      "fontFamilies": [
+        "{serif}"
+      ]
     },
     "$type": "typography",
     "$description": ""
   },
   "Eyebrow": {
     "$value": {
-      "fontFamilies": [
-        "{sans}"
-      ],
+      "lineHeights": "1.2",
       "fontSizes": "13",
       "fontWeights": "700",
-      "lineHeights": "1.2",
-      "letterSpacing": "1.4",
       "textCase": "uppercase",
-      "textDecoration": "none"
+      "textDecoration": "none",
+      "letterSpacing": "1.4",
+      "fontFamilies": [
+        "{sans}"
+      ]
     },
     "$type": "typography",
     "$description": ""
@@ -204,42 +220,47 @@
   },
   "H5": {
     "$value": {
-      "fontFamilies": [
-        "{serif}"
-      ],
+      "lineHeights": "1.2",
       "fontSizes": "16",
       "fontWeights": "700",
-      "lineHeights": "1.2",
-      "letterSpacing": "0",
       "textCase": "none",
-      "textDecoration": "none"
+      "textDecoration": "none",
+      "letterSpacing": "0",
+      "fontFamilies": [
+        "{serif}"
+      ]
     },
     "$type": "typography",
     "$description": ""
   },
   "H2": {
     "$value": {
-      "fontFamilies": [
-        "{sans}"
-      ],
+      "lineHeights": "1.25",
       "fontSizes": "19",
       "fontWeights": "700",
-      "lineHeights": "1.25",
-      "letterSpacing": "0",
       "textCase": "uppercase",
-      "textDecoration": "none"
+      "textDecoration": "none",
+      "letterSpacing": "0",
+      "fontFamilies": [
+        "{sans}"
+      ]
     },
     "$type": "typography",
     "$description": ""
   },
+  "large-radius": {
+    "$value": "16",
+    "$type": "borderRadius",
+    "$description": ""
+  },
   "BlogText": {
     "$value": {
+      "lineHeights": "1.68",
       "fontSizes": "19",
       "fontWeights": "300",
-      "lineHeights": "1.68",
-      "letterSpacing": "0",
       "textCase": "none",
       "textDecoration": "none",
+      "letterSpacing": "0",
       "fontFamilies": [
         "{serif}"
       ]
@@ -249,15 +270,15 @@
   },
   "Dek": {
     "$value": {
-      "fontFamilies": [
-        "{serif}"
-      ],
+      "lineHeights": "1.33",
       "fontSizes": "18",
       "fontWeights": "300",
-      "lineHeights": "1.33",
-      "letterSpacing": "0",
       "textCase": "none",
-      "textDecoration": "none"
+      "textDecoration": "none",
+      "letterSpacing": "0",
+      "fontFamilies": [
+        "{serif}"
+      ]
     },
     "$type": "typography",
     "$description": ""

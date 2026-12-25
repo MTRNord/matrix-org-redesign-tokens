@@ -1,0 +1,104 @@
+{
+  "filter": {
+    "menu-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "14.4",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1.3",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "corner-radius": {
+      "$value": "{button-radius}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "menu-hint-text": {
+      "$value": "{text-muted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "border": {
+      "$value": "{border-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "menu-background": {
+      "$value": "{surface-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "enabled-background": {
+      "$value": "{primary-text-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "menu-corner-radius": {
+      "$value": "{large-radius}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "menu-hint-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "13.6",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1.4",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "text": {
+      "$value": "{primary-text-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "14.4",
+        "fontWeights": "500",
+        "letterSpacing": "0",
+        "lineHeights": "1.3",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "enabled-text": {
+      "$value": "{primary-text-color-inverted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "border-hover": {
+      "$value": "{text-muted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "background": {
+      "$value": "{surface-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "menu-border": {
+      "$value": "{border-subtle}",
+      "$type": "color",
+      "$description": ""
+    }
+  }
+}

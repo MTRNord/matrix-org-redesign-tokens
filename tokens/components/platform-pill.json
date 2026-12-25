@@ -1,0 +1,114 @@
+{
+  "platform-pill": {
+    "web-text": {
+      "$value": "{platform.web.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "ios-background": {
+      "$value": "{platform.ios.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "corner-radius": {
+      "$value": "{button-radius}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "windows-background": {
+      "$value": "{platform.windows.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "web-background": {
+      "$value": "{platform.web.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "android-background": {
+      "$value": "{platform.android.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "macos-border": {
+      "$value": "{platform.macos.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "linux-border": {
+      "$value": "{platform.linux.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "macos-background": {
+      "$value": "{platform.macos.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "android-border": {
+      "$value": "{platform.android.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "web-border": {
+      "$value": "{platform.web.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "windows-text": {
+      "$value": "{platform.windows.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "11.5",
+        "fontWeights": "500",
+        "letterSpacing": "0",
+        "lineHeights": "1.6",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "linux-background": {
+      "$value": "{platform.linux.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "android-text": {
+      "$value": "{platform.android.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "linux-text": {
+      "$value": "{platform.linux.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "macos-text": {
+      "$value": "{platform.macos.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "windows-border": {
+      "$value": "{platform.windows.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "ios-border": {
+      "$value": "{platform.ios.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "ios-text": {
+      "$value": "{platform.ios.text}",
+      "$type": "color",
+      "$description": ""
+    }
+  }
+}

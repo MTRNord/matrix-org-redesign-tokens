@@ -1,0 +1,59 @@
+{
+  "provider-card": {
+    "background": {
+      "$value": "{background-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "border": {
+      "$value": "{border-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "corner-radius": {
+      "$value": "{large-radius}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "text": {
+      "$value": "{heading-text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "since-text": {
+      "$value": "{text-muted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "title-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "19",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.25",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "since-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "13.6",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1.4",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    }
+  }
+}

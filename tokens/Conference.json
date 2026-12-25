@@ -1,0 +1,29 @@
+{
+  "conference": {
+    "red": {
+      "$value": "{palette.red.500}",
+      "$type": "color",
+      "$description": ""
+    },
+    "amber": {
+      "$value": "{palette.amber.300}",
+      "$type": "color",
+      "$description": ""
+    },
+    "green": {
+      "$value": "{palette.green.200}",
+      "$type": "color",
+      "$description": ""
+    },
+    "cyan": {
+      "$value": "{palette.cyan.200}",
+      "$type": "color",
+      "$description": ""
+    },
+    "purple": {
+      "$value": "{palette.purple.500}",
+      "$type": "color",
+      "$description": ""
+    }
+  }
+}

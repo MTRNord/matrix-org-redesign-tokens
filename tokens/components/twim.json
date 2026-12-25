@@ -12,26 +12,26 @@
     },
     "quote": {
       "$value": {
-        "fontFamilies": [
-          "{serif}"
-        ],
+        "lineHeights": "1.31",
         "fontSizes": "16.8",
         "fontWeights": "300",
-        "lineHeights": "1.31"
+        "fontFamilies": [
+          "{serif}"
+        ]
       },
       "$type": "typography",
       "$description": ""
     },
     "quote-attribution": {
       "$value": {
-        "fontFamilies": [
-          "{sans}"
-        ],
+        "lineHeights": "1.2",
         "fontSizes": "13",
         "fontWeights": "700",
-        "lineHeights": "1.2",
+        "textCase": "uppercase",
         "letterSpacing": "1.4",
-        "textCase": "uppercase"
+        "fontFamilies": [
+          "{sans}"
+        ]
       },
       "$type": "typography",
       "$description": ""

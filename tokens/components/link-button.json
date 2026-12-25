@@ -1,0 +1,39 @@
+{
+  "link-button": {
+    "background": {
+      "$value": "{background-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "border": {
+      "$value": "{border-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "text": {
+      "$value": "{primary-text-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "corner-radius": {
+      "$value": "{button-radius}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "12",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1.3",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    }
+  }
+}

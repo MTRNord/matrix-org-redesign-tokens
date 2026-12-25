@@ -1,0 +1,74 @@
+{
+  "software-card": {
+    "background": {
+      "$value": "{background-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "border": {
+      "$value": "{border-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "corner-radius": {
+      "$value": "{large-radius}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "text": {
+      "$value": "{heading-text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "author-text": {
+      "$value": "{text-muted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "title-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "19",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.25",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "author-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "14.4",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1.45",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "body-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "14.4",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1.45",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "maturity": {
+    "stable-border": {
+      "$value": "{status.stable.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "alpha-border": {
+      "$value": "{status.alpha.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "corner-radius": {
+      "$value": "{button-radius}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "stable-background": {
+      "$value": "{status.stable.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "beta-background": {
+      "$value": "{status.beta.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "obsolete-background": {
+      "$value": "{status.obsolete.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "alpha-text": {
+      "$value": "{status.alpha.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "alpha-background": {
+      "$value": "{status.alpha.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "stable-text": {
+      "$value": "{status.stable.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "obsolete-text": {
+      "$value": "{status.obsolete.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "beta-text": {
+      "$value": "{status.beta.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "13.6",
+        "fontWeights": "500",
+        "letterSpacing": "0",
+        "lineHeights": "1.5",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "obsolete-border": {
+      "$value": "{status.obsolete.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "beta-border": {
+      "$value": "{status.beta.border}",
+      "$type": "color",
+      "$description": ""
+    }
+  }
+}

@@ -2,14 +2,14 @@
   "toc": {
     "title": {
       "$value": {
-        "fontFamilies": [
-          "{sans}"
-        ],
+        "lineHeights": "1.2",
         "fontSizes": "13",
         "fontWeights": "700",
-        "lineHeights": "1.2",
+        "textCase": "uppercase",
         "letterSpacing": "1.4",
-        "textCase": "uppercase"
+        "fontFamilies": [
+          "{sans}"
+        ]
       },
       "$type": "typography",
       "$description": ""
@@ -21,24 +21,24 @@
     },
     "current": {
       "$value": {
-        "fontFamilies": [
-          "{sans}"
-        ],
+        "lineHeights": "1.4",
         "fontSizes": "16",
         "fontWeights": "700",
-        "lineHeights": "1.4"
+        "fontFamilies": [
+          "{sans}"
+        ]
       },
       "$type": "typography",
       "$description": ""
     },
     "entry": {
       "$value": {
-        "fontFamilies": [
-          "{sans}"
-        ],
+        "lineHeights": "1.4",
         "fontSizes": "16",
         "fontWeights": "400",
-        "lineHeights": "1.4"
+        "fontFamilies": [
+          "{sans}"
+        ]
       },
       "$type": "typography",
       "$description": ""

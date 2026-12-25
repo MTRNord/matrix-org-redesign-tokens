@@ -1,0 +1,189 @@
+{
+  "language-pill": {
+    "red-border": {
+      "$value": "{pill-family.red.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "purple-background": {
+      "$value": "{pill-family.purple.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "blue-border": {
+      "$value": "{pill-family.blue.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "corner-radius": {
+      "$value": "{large-radius}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "orange-background": {
+      "$value": "{pill-family.orange.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "red-background": {
+      "$value": "{pill-family.red.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "blue-text": {
+      "$value": "{pill-family.blue.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "pink-background": {
+      "$value": "{pill-family.pink.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "purple-border": {
+      "$value": "{pill-family.purple.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "green-border": {
+      "$value": "{pill-family.green.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "teal-border": {
+      "$value": "{pill-family.teal.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "coral-background": {
+      "$value": "{pill-family.coral.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "green-text": {
+      "$value": "{pill-family.green.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "purple-text": {
+      "$value": "{pill-family.purple.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "yellow-border": {
+      "$value": "{pill-family.yellow.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "indigo-border": {
+      "$value": "{pill-family.indigo.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "pink-border": {
+      "$value": "{pill-family.pink.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "blue-background": {
+      "$value": "{pill-family.blue.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "coral-text": {
+      "$value": "{pill-family.coral.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "gray-border": {
+      "$value": "{pill-family.gray.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "pink-text": {
+      "$value": "{pill-family.pink.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "13.6",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1.2",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "red-text": {
+      "$value": "{pill-family.red.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "gray-background": {
+      "$value": "{pill-family.gray.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "yellow-background": {
+      "$value": "{pill-family.yellow.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "green-background": {
+      "$value": "{pill-family.green.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "coral-border": {
+      "$value": "{pill-family.coral.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "indigo-background": {
+      "$value": "{pill-family.indigo.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "gray-text": {
+      "$value": "{pill-family.gray.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "indigo-text": {
+      "$value": "{pill-family.indigo.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "orange-border": {
+      "$value": "{pill-family.orange.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "teal-background": {
+      "$value": "{pill-family.teal.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "yellow-text": {
+      "$value": "{pill-family.yellow.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "orange-text": {
+      "$value": "{pill-family.orange.text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "teal-text": {
+      "$value": "{pill-family.teal.text}",
+      "$type": "color",
+      "$description": ""
+    }
+  }
+}

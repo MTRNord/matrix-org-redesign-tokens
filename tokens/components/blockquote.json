@@ -1,0 +1,9 @@
+{
+  "blockquote": {
+    "bar-color": {
+      "$value": "{border-subtle}",
+      "$type": "color",
+      "$description": ""
+    }
+  }
+}

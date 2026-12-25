@@ -1,0 +1,59 @@
+{
+  "post-teaser": {
+    "divider": {
+      "$value": "{border-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "image-radius": {
+      "$value": "{small-radius}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "title": {
+      "$value": {
+        "fontFamilies": [
+          "{sans}"
+        ],
+        "fontSizes": "26",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.2",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "featured-title": {
+      "$value": {
+        "fontFamilies": [
+          "{sans}"
+        ],
+        "fontSizes": "40",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.15",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "excerpt": {
+      "$value": {
+        "fontFamilies": [
+          "{serif}"
+        ],
+        "fontSizes": "17",
+        "fontWeights": "300",
+        "letterSpacing": "0",
+        "lineHeights": "1.55",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    }
+  }
+}

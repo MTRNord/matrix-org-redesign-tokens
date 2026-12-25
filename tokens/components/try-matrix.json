@@ -1,0 +1,179 @@
+{
+  "try-matrix": {
+    "premium-border": {
+      "$value": "{pill-family.green.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "card-background": {
+      "$value": "{background-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "heading": {
+      "$value": "{heading-text}",
+      "$type": "color",
+      "$description": ""
+    },
+    "mobile-heading-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "27",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.25",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "quickstart-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "45",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.25",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "mobile-button-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "15.6",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.25",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "body-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "17.6",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1.65",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "tier-background": {
+      "$value": "{surface-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "heading-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "35",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.25",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "text": {
+      "$value": "{primary-text-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "card-border": {
+      "$value": "{border-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "link": {
+      "$value": "{ecosystem-link}",
+      "$type": "color",
+      "$description": ""
+    },
+    "provider-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "16",
+        "fontWeights": "600",
+        "letterSpacing": "0",
+        "lineHeights": "1.25",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "plan-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "17.6",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.25",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "tier-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "22.4",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.25",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "premium-background": {
+      "$value": "{pill-family.green.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "badge-font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "13.6",
+        "fontWeights": "500",
+        "letterSpacing": "0",
+        "lineHeights": "1.25",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    }
+  }
+}

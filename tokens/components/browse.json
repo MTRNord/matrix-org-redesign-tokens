@@ -1,0 +1,34 @@
+{
+  "browse": {
+    "title-color": {
+      "$value": "{text-muted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "link-color": {
+      "$value": "{link}",
+      "$type": "color",
+      "$description": ""
+    },
+    "current-color": {
+      "$value": "{primary-text-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "current-background": {
+      "$value": "{surface-muted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "current-marker": {
+      "$value": "{primary-text-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "divider": {
+      "$value": "{border-subtle}",
+      "$type": "color",
+      "$description": ""
+    }
+  }
+}

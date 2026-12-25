@@ -2,12 +2,12 @@
   "share": {
     "text": {
       "$value": {
-        "fontSizes": "16",
-        "fontWeights": "700",
-        "textCase": "uppercase",
         "fontFamilies": [
           "{sans}"
-        ]
+        ],
+        "fontSizes": "13",
+        "fontWeights": "700",
+        "textCase": "uppercase"
       },
       "$type": "typography",
       "$description": ""

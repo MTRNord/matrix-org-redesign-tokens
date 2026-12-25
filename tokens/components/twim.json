@@ -12,12 +12,12 @@
     },
     "quote": {
       "$value": {
-        "lineHeights": "1.31",
-        "fontSizes": "16.8",
-        "fontWeights": "300",
         "fontFamilies": [
           "{serif}"
-        ]
+        ],
+        "fontSizes": "16.8",
+        "fontWeights": "300",
+        "lineHeights": "1.55"
       },
       "$type": "typography",
       "$description": ""

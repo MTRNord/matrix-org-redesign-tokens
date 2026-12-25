@@ -1,0 +1,49 @@
+{
+  "pagination": {
+    "background": {
+      "$value": "{surface-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "text": {
+      "$value": "{primary-text-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "border": {
+      "$value": "{border-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "current-background": {
+      "$value": "{primary-text-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "current-text": {
+      "$value": "{primary-text-color-inverted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "corner-radius": {
+      "$value": "{button-radius}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "font": {
+      "$value": {
+        "fontFamilies": [
+          "{inter}"
+        ],
+        "fontSizes": "14.4",
+        "fontWeights": "500",
+        "letterSpacing": "0",
+        "lineHeights": "1.3",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    }
+  }
+}

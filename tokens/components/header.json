@@ -76,6 +76,11 @@
       "$value": "{surface.dark}",
       "$type": "color",
       "$description": ""
+    },
+    "link-color-hover": {
+      "$value": "{accent.on-dark}",
+      "$type": "color",
+      "$description": ""
     }
   }
 }

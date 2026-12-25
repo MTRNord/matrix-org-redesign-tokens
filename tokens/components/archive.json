@@ -1,0 +1,69 @@
+{
+  "archive": {
+    "divider": {
+      "$value": "{border-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "year-font": {
+      "$value": {
+        "fontFamilies": [
+          "{sans}"
+        ],
+        "fontSizes": "26",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.2",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "year-color": {
+      "$value": "{primary-text-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "date-font": {
+      "$value": {
+        "fontFamilies": [
+          "{sans}"
+        ],
+        "fontSizes": "16",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1.4",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "date-color": {
+      "$value": "{text-muted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "title-font": {
+      "$value": {
+        "fontFamilies": [
+          "{sans}"
+        ],
+        "fontSizes": "16",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1.4",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "title-color": {
+      "$value": "{link}",
+      "$type": "color",
+      "$description": ""
+    }
+  }
+}

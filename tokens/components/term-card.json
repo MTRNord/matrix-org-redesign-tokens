@@ -1,0 +1,109 @@
+{
+  "term-card": {
+    "name-color": {
+      "$value": "{primary-text-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "count-color": {
+      "$value": "{text-muted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "count-font": {
+      "$value": {
+        "fontFamilies": [
+          "{sans}"
+        ],
+        "fontSizes": "13",
+        "fontWeights": "700",
+        "letterSpacing": "1.4",
+        "lineHeights": "1.2",
+        "textCase": "uppercase",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "all-font": {
+      "$value": {
+        "fontFamilies": [
+          "{sans}"
+        ],
+        "fontSizes": "16",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.4",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "date-font": {
+      "$value": {
+        "fontFamilies": [
+          "{sans}"
+        ],
+        "fontSizes": "13",
+        "fontWeights": "700",
+        "letterSpacing": "1.4",
+        "lineHeights": "1.2",
+        "textCase": "uppercase",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "border": {
+      "$value": "{border-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "all-color": {
+      "$value": "{link}",
+      "$type": "color",
+      "$description": ""
+    },
+    "post-font": {
+      "$value": {
+        "fontFamilies": [
+          "{sans}"
+        ],
+        "fontSizes": "16",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1.4",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "name-font": {
+      "$value": {
+        "fontFamilies": [
+          "{sans}"
+        ],
+        "fontSizes": "26",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.2",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "date-color": {
+      "$value": "{text-muted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "post-color": {
+      "$value": "{link}",
+      "$type": "color",
+      "$description": ""
+    }
+  }
+}

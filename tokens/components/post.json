@@ -1,0 +1,149 @@
+{
+  "post": {
+    "warning-background": {
+      "$value": "{status.beta.background}",
+      "$type": "color",
+      "$description": ""
+    },
+    "reading-width": {
+      "$value": "660px",
+      "$type": "sizing",
+      "$description": ""
+    },
+    "note-border": {
+      "$value": "{border-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "h3": {
+      "$value": {
+        "fontFamilies": [
+          "{serif}"
+        ],
+        "fontSizes": "25",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.3",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "media-width": {
+      "$value": "900px",
+      "$type": "sizing",
+      "$description": ""
+    },
+    "caption-color": {
+      "$value": "{text-muted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "code-background": {
+      "$value": "{surface-muted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "h2": {
+      "$value": {
+        "fontFamilies": [
+          "{sans}"
+        ],
+        "fontSizes": "30",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.25",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "h4": {
+      "$value": {
+        "fontFamilies": [
+          "{serif}"
+        ],
+        "fontSizes": "21",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.35",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "code-text": {
+      "$value": "{primary-text-color}",
+      "$type": "color",
+      "$description": ""
+    },
+    "progress-color": {
+      "$value": "{accent-border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "important-border": {
+      "$value": "{accent-border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "title": {
+      "$value": {
+        "fontFamilies": [
+          "{sans}"
+        ],
+        "fontSizes": "40",
+        "fontWeights": "700",
+        "letterSpacing": "0",
+        "lineHeights": "1.15",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "callout-background": {
+      "$value": "{surface-muted}",
+      "$type": "color",
+      "$description": ""
+    },
+    "progress-track": {
+      "$value": "{border-subtle}",
+      "$type": "color",
+      "$description": ""
+    },
+    "caption": {
+      "$value": {
+        "fontFamilies": [
+          "{sans}"
+        ],
+        "fontSizes": "15",
+        "fontWeights": "400",
+        "letterSpacing": "0",
+        "lineHeights": "1.5",
+        "textCase": "none",
+        "textDecoration": "none"
+      },
+      "$type": "typography",
+      "$description": ""
+    },
+    "compact-header": {
+      "$value": "64px",
+      "$type": "sizing",
+      "$description": ""
+    },
+    "warning-border": {
+      "$value": "{status.beta.border}",
+      "$type": "color",
+      "$description": ""
+    },
+    "warning-label": {
+      "$value": "{status.beta.text}",
+      "$type": "color",
+      "$description": ""
+    }
+  }
+}
